@@ -1,5 +1,8 @@
 Welcome to the GesturableGraph wiki!
 ## 💡 그라운드 룰
+```
+DDD가 아닌 RDD로 책임-주도 설계를 하고, 메서드별 Test를 하여 구현을 하도록 한다
+```
 ## 💡 혼자하는 회의
 ## 💡 버그 리포트
 ## 💡 개발 문서화
