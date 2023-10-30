@@ -4,6 +4,8 @@ Welcome to the GesturableGraph wiki!
 DDD가 아닌 RDD(책임-주도 설계)를 하고 메서드별 Test를 하여 구현을 하도록 한다
 ```
 ## 💡 혼자하는 회의
+<img src=https://github.com/ohdair/GesturableGraph/assets/79438622/f484d1c5-61c4-40ac-9015-4e0b23b3b86b width=800>
+구성 및 예상 메서드 계획으로 진행
 
 날짜 | 주제 | 회의록
 -- | -- | --
