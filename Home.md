@@ -4,6 +4,17 @@ Welcome to the GesturableGraph wiki!
 DDD가 아닌 RDD(책임-주도 설계)를 하고 메서드별 Test를 하여 구현을 하도록 한다
 ```
 ## 💡 혼자하는 회의
+
+날짜 | 주제 | 회의록
+-- | -- | --
+23-08-04 | 메서드 기준으로 계획 | [1차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-08-04)
+23-08-09 | 메서드와 데이터의 분리 | [2차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-08-09)
+23-08-18 | 데이터 변환 | [3차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-08-18)
+23-08-31 | 테스트 추가 | [4차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-08-31)
+23-09-01 | 의존성 제거 | [5차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-09-01)
+ﾠﾠ | ‣ 코로나 및 응급실 등 건강 악화 |  
+23-10-30 | 에러 해결 및 라이브러리 사용 점검 | [6차 회의](https://github.com/ohdair/GesturableGraph/wiki/2023-10-30)
+
 ## 💡 버그 리포트
 ## 💡 개발 문서화
 ## 💡 커밋 템플릿
